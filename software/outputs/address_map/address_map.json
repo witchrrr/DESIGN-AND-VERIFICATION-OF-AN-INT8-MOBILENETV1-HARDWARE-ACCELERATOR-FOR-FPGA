@@ -1,0 +1,460 @@
+{
+  "format_version": 1,
+  "architecture": {
+    "model": "MobileNetV1CIFAR10",
+    "width_mult": 2.0,
+    "input_shape": [
+      3,
+      32,
+      32
+    ],
+    "num_classes": 10,
+    "macs_per_cycle": 4
+  },
+  "weight_memory": {
+    "dtype": "int8",
+    "total_count": 276160,
+    "last_valid_address": 276159,
+    "address_unit": "one INT8 value"
+  },
+  "bias_memory": {
+    "dtype": "int32",
+    "total_count": 2570,
+    "last_valid_address": 2569,
+    "address_unit": "one INT32 value"
+  },
+  "weight_layers": [
+    {
+      "index": 0,
+      "network_layer": 0,
+      "type": "STEM",
+      "layer": "stem.conv",
+      "offset": 0,
+      "count": 1728,
+      "shape": [
+        64,
+        3,
+        3,
+        3
+      ],
+      "dtype": "int8"
+    },
+    {
+      "index": 1,
+      "network_layer": 1,
+      "type": "DEPTHWISE",
+      "layer": "dw_sep_1.depthwise",
+      "offset": 1728,
+      "count": 768,
+      "shape": [
+        64,
+        1,
+        3,
+        3
+      ],
+      "dtype": "int8"
+    },
+    {
+      "index": 2,
+      "network_layer": 1,
+      "type": "POINTWISE",
+      "layer": "dw_sep_1.pointwise",
+      "offset": 2496,
+      "count": 4096,
+      "shape": [
+        64,
+        64,
+        1,
+        1
+      ],
+      "dtype": "int8"
+    },
+    {
+      "index": 3,
+      "network_layer": 2,
+      "type": "DEPTHWISE",
+      "layer": "dw_sep_2.depthwise",
+      "offset": 6592,
+      "count": 768,
+      "shape": [
+        64,
+        1,
+        3,
+        3
+      ],
+      "dtype": "int8"
+    },
+    {
+      "index": 4,
+      "network_layer": 2,
+      "type": "POINTWISE",
+      "layer": "dw_sep_2.pointwise",
+      "offset": 7360,
+      "count": 8192,
+      "shape": [
+        128,
+        64,
+        1,
+        1
+      ],
+      "dtype": "int8"
+    },
+    {
+      "index": 5,
+      "network_layer": 3,
+      "type": "DEPTHWISE",
+      "layer": "dw_sep_3.depthwise",
+      "offset": 15552,
+      "count": 1536,
+      "shape": [
+        128,
+        1,
+        3,
+        3
+      ],
+      "dtype": "int8"
+    },
+    {
+      "index": 6,
+      "network_layer": 3,
+      "type": "POINTWISE",
+      "layer": "dw_sep_3.pointwise",
+      "offset": 17088,
+      "count": 16384,
+      "shape": [
+        128,
+        128,
+        1,
+        1
+      ],
+      "dtype": "int8"
+    },
+    {
+      "index": 7,
+      "network_layer": 4,
+      "type": "DEPTHWISE",
+      "layer": "dw_sep_4.depthwise",
+      "offset": 33472,
+      "count": 1536,
+      "shape": [
+        128,
+        1,
+        3,
+        3
+      ],
+      "dtype": "int8"
+    },
+    {
+      "index": 8,
+      "network_layer": 4,
+      "type": "POINTWISE",
+      "layer": "dw_sep_4.pointwise",
+      "offset": 35008,
+      "count": 32768,
+      "shape": [
+        256,
+        128,
+        1,
+        1
+      ],
+      "dtype": "int8"
+    },
+    {
+      "index": 9,
+      "network_layer": 5,
+      "type": "DEPTHWISE",
+      "layer": "dw_sep_5.depthwise",
+      "offset": 67776,
+      "count": 3072,
+      "shape": [
+        256,
+        1,
+        3,
+        3
+      ],
+      "dtype": "int8"
+    },
+    {
+      "index": 10,
+      "network_layer": 5,
+      "type": "POINTWISE",
+      "layer": "dw_sep_5.pointwise",
+      "offset": 70848,
+      "count": 65536,
+      "shape": [
+        256,
+        256,
+        1,
+        1
+      ],
+      "dtype": "int8"
+    },
+    {
+      "index": 11,
+      "network_layer": 6,
+      "type": "DEPTHWISE",
+      "layer": "dw_sep_6.depthwise",
+      "offset": 136384,
+      "count": 3072,
+      "shape": [
+        256,
+        1,
+        3,
+        3
+      ],
+      "dtype": "int8"
+    },
+    {
+      "index": 12,
+      "network_layer": 6,
+      "type": "POINTWISE",
+      "layer": "dw_sep_6.pointwise",
+      "offset": 139456,
+      "count": 65536,
+      "shape": [
+        256,
+        256,
+        1,
+        1
+      ],
+      "dtype": "int8"
+    },
+    {
+      "index": 13,
+      "network_layer": 7,
+      "type": "DEPTHWISE",
+      "layer": "dw_sep_7.depthwise",
+      "offset": 204992,
+      "count": 3072,
+      "shape": [
+        256,
+        1,
+        3,
+        3
+      ],
+      "dtype": "int8"
+    },
+    {
+      "index": 14,
+      "network_layer": 7,
+      "type": "POINTWISE",
+      "layer": "dw_sep_7.pointwise",
+      "offset": 208064,
+      "count": 65536,
+      "shape": [
+        256,
+        256,
+        1,
+        1
+      ],
+      "dtype": "int8"
+    },
+    {
+      "index": 15,
+      "network_layer": 8,
+      "type": "FC",
+      "layer": "fc",
+      "offset": 273600,
+      "count": 2560,
+      "shape": [
+        10,
+        256
+      ],
+      "dtype": "int8"
+    }
+  ],
+  "bias_layers": [
+    {
+      "index": 0,
+      "network_layer": 0,
+      "type": "STEM",
+      "layer": "stem.conv",
+      "offset": 0,
+      "count": 64,
+      "shape": [
+        64
+      ],
+      "dtype": "int32"
+    },
+    {
+      "index": 1,
+      "network_layer": 1,
+      "type": "DEPTHWISE",
+      "layer": "dw_sep_1.depthwise",
+      "offset": 64,
+      "count": 64,
+      "shape": [
+        64
+      ],
+      "dtype": "int32"
+    },
+    {
+      "index": 2,
+      "network_layer": 1,
+      "type": "POINTWISE",
+      "layer": "dw_sep_1.pointwise",
+      "offset": 128,
+      "count": 64,
+      "shape": [
+        64
+      ],
+      "dtype": "int32"
+    },
+    {
+      "index": 3,
+      "network_layer": 2,
+      "type": "DEPTHWISE",
+      "layer": "dw_sep_2.depthwise",
+      "offset": 192,
+      "count": 64,
+      "shape": [
+        64
+      ],
+      "dtype": "int32"
+    },
+    {
+      "index": 4,
+      "network_layer": 2,
+      "type": "POINTWISE",
+      "layer": "dw_sep_2.pointwise",
+      "offset": 256,
+      "count": 128,
+      "shape": [
+        128
+      ],
+      "dtype": "int32"
+    },
+    {
+      "index": 5,
+      "network_layer": 3,
+      "type": "DEPTHWISE",
+      "layer": "dw_sep_3.depthwise",
+      "offset": 384,
+      "count": 128,
+      "shape": [
+        128
+      ],
+      "dtype": "int32"
+    },
+    {
+      "index": 6,
+      "network_layer": 3,
+      "type": "POINTWISE",
+      "layer": "dw_sep_3.pointwise",
+      "offset": 512,
+      "count": 128,
+      "shape": [
+        128
+      ],
+      "dtype": "int32"
+    },
+    {
+      "index": 7,
+      "network_layer": 4,
+      "type": "DEPTHWISE",
+      "layer": "dw_sep_4.depthwise",
+      "offset": 640,
+      "count": 128,
+      "shape": [
+        128
+      ],
+      "dtype": "int32"
+    },
+    {
+      "index": 8,
+      "network_layer": 4,
+      "type": "POINTWISE",
+      "layer": "dw_sep_4.pointwise",
+      "offset": 768,
+      "count": 256,
+      "shape": [
+        256
+      ],
+      "dtype": "int32"
+    },
+    {
+      "index": 9,
+      "network_layer": 5,
+      "type": "DEPTHWISE",
+      "layer": "dw_sep_5.depthwise",
+      "offset": 1024,
+      "count": 256,
+      "shape": [
+        256
+      ],
+      "dtype": "int32"
+    },
+    {
+      "index": 10,
+      "network_layer": 5,
+      "type": "POINTWISE",
+      "layer": "dw_sep_5.pointwise",
+      "offset": 1280,
+      "count": 256,
+      "shape": [
+        256
+      ],
+      "dtype": "int32"
+    },
+    {
+      "index": 11,
+      "network_layer": 6,
+      "type": "DEPTHWISE",
+      "layer": "dw_sep_6.depthwise",
+      "offset": 1536,
+      "count": 256,
+      "shape": [
+        256
+      ],
+      "dtype": "int32"
+    },
+    {
+      "index": 12,
+      "network_layer": 6,
+      "type": "POINTWISE",
+      "layer": "dw_sep_6.pointwise",
+      "offset": 1792,
+      "count": 256,
+      "shape": [
+        256
+      ],
+      "dtype": "int32"
+    },
+    {
+      "index": 13,
+      "network_layer": 7,
+      "type": "DEPTHWISE",
+      "layer": "dw_sep_7.depthwise",
+      "offset": 2048,
+      "count": 256,
+      "shape": [
+        256
+      ],
+      "dtype": "int32"
+    },
+    {
+      "index": 14,
+      "network_layer": 7,
+      "type": "POINTWISE",
+      "layer": "dw_sep_7.pointwise",
+      "offset": 2304,
+      "count": 256,
+      "shape": [
+        256
+      ],
+      "dtype": "int32"
+    },
+    {
+      "index": 15,
+      "network_layer": 8,
+      "type": "FC",
+      "layer": "fc",
+      "offset": 2560,
+      "count": 10,
+      "shape": [
+        10
+      ],
+      "dtype": "int32"
+    }
+  ]
+}

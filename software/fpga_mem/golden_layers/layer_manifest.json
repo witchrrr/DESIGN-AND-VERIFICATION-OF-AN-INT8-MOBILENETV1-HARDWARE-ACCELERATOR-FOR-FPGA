@@ -1,0 +1,193 @@
+{
+  "format": "INT8_HEX_PER_LINE",
+  "tensor_layout": "CHW",
+  "int8_encoding": "two_complement",
+  "layers": [
+    {
+      "name": "input_quantized_chw",
+      "file": "input_quantized_chw.mem",
+      "dtype": "int8",
+      "shape": [
+        3,
+        32,
+        32
+      ]
+    },
+    {
+      "name": "input_quantized_hwc",
+      "file": "input_quantized_hwc.mem",
+      "dtype": "int8",
+      "shape": [
+        32,
+        32,
+        3
+      ]
+    },
+    {
+      "name": "stem.conv",
+      "file": "stem_output.mem",
+      "dtype": "int8",
+      "shape": [
+        64,
+        32,
+        32
+      ]
+    },
+    {
+      "name": "dw_sep_1.depthwise",
+      "file": "dw1_output.mem",
+      "dtype": "int8",
+      "shape": [
+        64,
+        32,
+        32
+      ]
+    },
+    {
+      "name": "dw_sep_1.pointwise",
+      "file": "pw1_output.mem",
+      "dtype": "int8",
+      "shape": [
+        64,
+        32,
+        32
+      ]
+    },
+    {
+      "name": "dw_sep_2.depthwise",
+      "file": "dw2_output.mem",
+      "dtype": "int8",
+      "shape": [
+        64,
+        16,
+        16
+      ]
+    },
+    {
+      "name": "dw_sep_2.pointwise",
+      "file": "pw2_output.mem",
+      "dtype": "int8",
+      "shape": [
+        128,
+        16,
+        16
+      ]
+    },
+    {
+      "name": "dw_sep_3.depthwise",
+      "file": "dw3_output.mem",
+      "dtype": "int8",
+      "shape": [
+        128,
+        16,
+        16
+      ]
+    },
+    {
+      "name": "dw_sep_3.pointwise",
+      "file": "pw3_output.mem",
+      "dtype": "int8",
+      "shape": [
+        128,
+        16,
+        16
+      ]
+    },
+    {
+      "name": "dw_sep_4.depthwise",
+      "file": "dw4_output.mem",
+      "dtype": "int8",
+      "shape": [
+        128,
+        8,
+        8
+      ]
+    },
+    {
+      "name": "dw_sep_4.pointwise",
+      "file": "pw4_output.mem",
+      "dtype": "int8",
+      "shape": [
+        256,
+        8,
+        8
+      ]
+    },
+    {
+      "name": "dw_sep_5.depthwise",
+      "file": "dw5_output.mem",
+      "dtype": "int8",
+      "shape": [
+        256,
+        8,
+        8
+      ]
+    },
+    {
+      "name": "dw_sep_5.pointwise",
+      "file": "pw5_output.mem",
+      "dtype": "int8",
+      "shape": [
+        256,
+        8,
+        8
+      ]
+    },
+    {
+      "name": "dw_sep_6.depthwise",
+      "file": "dw6_output.mem",
+      "dtype": "int8",
+      "shape": [
+        256,
+        8,
+        8
+      ]
+    },
+    {
+      "name": "dw_sep_6.pointwise",
+      "file": "pw6_output.mem",
+      "dtype": "int8",
+      "shape": [
+        256,
+        8,
+        8
+      ]
+    },
+    {
+      "name": "dw_sep_7.depthwise",
+      "file": "dw7_output.mem",
+      "dtype": "int8",
+      "shape": [
+        256,
+        8,
+        8
+      ]
+    },
+    {
+      "name": "dw_sep_7.pointwise",
+      "file": "pw7_output.mem",
+      "dtype": "int8",
+      "shape": [
+        256,
+        8,
+        8
+      ]
+    },
+    {
+      "name": "gap",
+      "file": "gap_output.mem",
+      "dtype": "int8",
+      "shape": [
+        256
+      ]
+    },
+    {
+      "name": "fc",
+      "file": "fc_output.mem",
+      "dtype": "int32",
+      "shape": [
+        10
+      ]
+    }
+  ]
+}

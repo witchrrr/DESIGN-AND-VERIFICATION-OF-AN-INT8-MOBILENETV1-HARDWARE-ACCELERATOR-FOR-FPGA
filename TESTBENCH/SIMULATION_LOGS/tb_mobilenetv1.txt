@@ -1,0 +1,82 @@
+# run 1000ns
+
+============================================================
+     MOBILENETV1 TOP-LEVEL TESTBENCH -- PER-LAYER CHECK
+============================================================
+ Input file : D:/mobilenetv1_fpga/fpga_mem/input/input_image.mem
+ Clock      : 100 MHz
+============================================================
+
+[105000 ns] Reset deactivated.
+[155000 ns] Start signal asserted.
+[165000 ns | Cycle 5] STATE:           T_IDLE ->           T_STEM | Duration: 5 cycles
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_mobilenet_top_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:08 ; elapsed = 00:00:24 . Memory (MB): peak = 2937.082 ; gain = 0.000
+run all
+[17694915000 ns | Cycle 1769480] STATE:           T_STEM ->            T_DW1 | Duration: 1769475 cycles
+[STEM] PASS: all 65536 values match golden. (region0)
+[27525345000 ns | Cycle 2752523] STATE:            T_DW1 ->            T_PW1 | Duration: 983043 cycles
+[DW1] PASS: all 65536 values match golden. (region1)
+[38011145000 ns | Cycle 3801103] STATE:            T_PW1 ->            T_DW2 | Duration: 1048580 cycles
+[PW1] PASS: all 65536 values match golden. (region0)
+[40468775000 ns | Cycle 4046866] STATE:            T_DW2 ->            T_PW2 | Duration: 245763 cycles
+[DW2] PASS: all 16384 values match golden. (region1)
+[45711695000 ns | Cycle 4571158] STATE:            T_PW2 ->            T_DW3 | Duration: 524292 cycles
+[PW2] PASS: all 32768 values match golden. (region0)
+[50626925000 ns | Cycle 5062681] STATE:            T_DW3 ->            T_PW3 | Duration: 491523 cycles
+[DW3] PASS: all 32768 values match golden. (region1)
+[61112725000 ns | Cycle 6111261] STATE:            T_PW3 ->            T_DW4 | Duration: 1048580 cycles
+[PW3] PASS: all 32768 values match golden. (region0)
+[62341555000 ns | Cycle 6234144] STATE:            T_DW4 ->            T_PW4 | Duration: 122883 cycles
+[DW4] PASS: all 8192 values match golden. (region1)
+[67584475000 ns | Cycle 6758436] STATE:            T_PW4 ->            T_DW5 | Duration: 524292 cycles
+[PW4] PASS: all 16384 values match golden. (region0)
+[70042105000 ns | Cycle 7004199] STATE:            T_DW5 ->            T_PW5 | Duration: 245763 cycles
+[DW5] PASS: all 16384 values match golden. (region1)
+[80527905000 ns | Cycle 8052779] STATE:            T_PW5 ->            T_DW6 | Duration: 1048580 cycles
+[PW5] PASS: all 16384 values match golden. (region0)
+[82985535000 ns | Cycle 8298542] STATE:            T_DW6 ->            T_PW6 | Duration: 245763 cycles
+[DW6] PASS: all 16384 values match golden. (region1)
+[93471335000 ns | Cycle 9347122] STATE:            T_PW6 ->            T_DW7 | Duration: 1048580 cycles
+[PW6] PASS: all 16384 values match golden. (region0)
+[95928965000 ns | Cycle 9592885] STATE:            T_DW7 ->            T_PW7 | Duration: 245763 cycles
+[DW7] PASS: all 16384 values match golden. (region1)
+[106414765000 ns | Cycle 10641465] STATE:            T_PW7 ->            T_GAP | Duration: 1048580 cycles
+[PW7] PASS: all 16384 values match golden. (region0)
+[106908875000 ns | Cycle 10690876] STATE:            T_GAP ->             T_FC | Duration: 49411 cycles
+
+============================================================
+                 INFERENCE COMPLETE
+============================================================
+ Total Execution Time : 106986195000 ns
+ Total Clock Cycles   : 10698609
+============================================================
+
+-------------------------------------------
+   CLASS LOGIT SUMMARY (RTL vs golden)
+-------------------------------------------
+ Class | RTL Logit   | Golden Logit
+-------+-------------+-------------
+   0   |     -11108  |     -11108              
+   1   |      40291  |      40291 <-- PREDICTED
+   2   |     -12859  |     -12859              
+   3   |      -8400  |      -8400              
+   4   |     -10332  |     -10332              
+   5   |     -12978  |     -12978              
+   6   |      -9082  |      -9082              
+   7   |     -11288  |     -11288              
+   8   |       9308  |       9308              
+   9   |      25939  |      25939              
+-------------------------------------------
+[FC] PASS: all 10 logits match golden.
+ PREDICTED CLASS: 1
+-------------------------------------------
+
+============================================================
+[OVERALL] PASS: every layer matches golden end to end.
+============================================================
+[106986205000 ns | Cycle 10698609] STATE:             T_FC ->           T_DONE | Duration: 7733 cycles
+[106986215000 ns | Cycle 10698610] STATE:           T_DONE ->           T_IDLE | Duration: 1 cycles
+$finish called at time : 106986295 ns : File "D:/capstone2/mac4/mac4.srcs/sim_1/new/tb_stem.v" Line 363
+run: Time (s): cpu = 00:01:35 ; elapsed = 00:05:47 . Memory (MB): peak = 2937.082 ; gain = 0.000

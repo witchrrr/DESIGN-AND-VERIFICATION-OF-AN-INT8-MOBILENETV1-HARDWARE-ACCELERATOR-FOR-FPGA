@@ -1,0 +1,161 @@
+STEM GOLDEN DEBUG
+=================
+shape=(64, 32, 32)
+dtype=int8
+
+ADDR=    0 CH=  0 Y= 0 X= 0 VALUE=   2
+ADDR=    1 CH=  0 Y= 0 X= 1 VALUE=   8
+ADDR=    2 CH=  0 Y= 0 X= 2 VALUE=  16
+ADDR=    3 CH=  0 Y= 0 X= 3 VALUE=  23
+ADDR=    4 CH=  0 Y= 0 X= 4 VALUE=  14
+ADDR=    5 CH=  0 Y= 0 X= 5 VALUE=   0
+ADDR=    6 CH=  0 Y= 0 X= 6 VALUE=   7
+ADDR=    7 CH=  0 Y= 0 X= 7 VALUE=  18
+ADDR=    8 CH=  0 Y= 0 X= 8 VALUE=  11
+ADDR=    9 CH=  0 Y= 0 X= 9 VALUE=   7
+ADDR=   10 CH=  0 Y= 0 X=10 VALUE=  13
+ADDR=   11 CH=  0 Y= 0 X=11 VALUE=  15
+ADDR=   12 CH=  0 Y= 0 X=12 VALUE=  13
+ADDR=   13 CH=  0 Y= 0 X=13 VALUE=  17
+ADDR=   14 CH=  0 Y= 0 X=14 VALUE=  18
+ADDR=   15 CH=  0 Y= 0 X=15 VALUE=  16
+ADDR=   16 CH=  0 Y= 0 X=16 VALUE=  17
+ADDR=   17 CH=  0 Y= 0 X=17 VALUE=  11
+ADDR=   18 CH=  0 Y= 0 X=18 VALUE=  11
+ADDR=   19 CH=  0 Y= 0 X=19 VALUE=  15
+ADDR=   20 CH=  0 Y= 0 X=20 VALUE=  16
+ADDR=   21 CH=  0 Y= 0 X=21 VALUE=  14
+ADDR=   22 CH=  0 Y= 0 X=22 VALUE=  12
+ADDR=   23 CH=  0 Y= 0 X=23 VALUE=  16
+ADDR=   24 CH=  0 Y= 0 X=24 VALUE=  21
+ADDR=   25 CH=  0 Y= 0 X=25 VALUE=  25
+ADDR=   26 CH=  0 Y= 0 X=26 VALUE=  26
+ADDR=   27 CH=  0 Y= 0 X=27 VALUE=  27
+ADDR=   28 CH=  0 Y= 0 X=28 VALUE=  32
+ADDR=   29 CH=  0 Y= 0 X=29 VALUE=  37
+ADDR=   30 CH=  0 Y= 0 X=30 VALUE=  37
+ADDR=   31 CH=  0 Y= 0 X=31 VALUE=  23
+ADDR=   32 CH=  0 Y= 1 X= 0 VALUE=   8
+ADDR=   33 CH=  0 Y= 1 X= 1 VALUE=   0
+ADDR=   34 CH=  0 Y= 1 X= 2 VALUE=   0
+ADDR=   35 CH=  0 Y= 1 X= 3 VALUE=   3
+ADDR=   36 CH=  0 Y= 1 X= 4 VALUE=  21
+ADDR=   37 CH=  0 Y= 1 X= 5 VALUE=  16
+ADDR=   38 CH=  0 Y= 1 X= 6 VALUE=   0
+ADDR=   39 CH=  0 Y= 1 X= 7 VALUE=   1
+ADDR=   40 CH=  0 Y= 1 X= 8 VALUE=   5
+ADDR=   41 CH=  0 Y= 1 X= 9 VALUE=   6
+ADDR=   42 CH=  0 Y= 1 X=10 VALUE=   7
+ADDR=   43 CH=  0 Y= 1 X=11 VALUE=  15
+ADDR=   44 CH=  0 Y= 1 X=12 VALUE=  13
+ADDR=   45 CH=  0 Y= 1 X=13 VALUE=   0
+ADDR=   46 CH=  0 Y= 1 X=14 VALUE=   0
+ADDR=   47 CH=  0 Y= 1 X=15 VALUE=   4
+ADDR=   48 CH=  0 Y= 1 X=16 VALUE=   3
+ADDR=   49 CH=  0 Y= 1 X=17 VALUE=   7
+ADDR=   50 CH=  0 Y= 1 X=18 VALUE=   4
+ADDR=   51 CH=  0 Y= 1 X=19 VALUE=   0
+ADDR=   52 CH=  0 Y= 1 X=20 VALUE=   0
+ADDR=   53 CH=  0 Y= 1 X=21 VALUE=   7
+ADDR=   54 CH=  0 Y= 1 X=22 VALUE=  10
+ADDR=   55 CH=  0 Y= 1 X=23 VALUE=   6
+ADDR=   56 CH=  0 Y= 1 X=24 VALUE=   2
+ADDR=   57 CH=  0 Y= 1 X=25 VALUE=   0
+ADDR=   58 CH=  0 Y= 1 X=26 VALUE=   0
+ADDR=   59 CH=  0 Y= 1 X=27 VALUE=   0
+ADDR=   60 CH=  0 Y= 1 X=28 VALUE=   0
+ADDR=   61 CH=  0 Y= 1 X=29 VALUE=   0
+ADDR=   62 CH=  0 Y= 1 X=30 VALUE=   0
+ADDR=   63 CH=  0 Y= 1 X=31 VALUE=   1
+ADDR=   64 CH=  0 Y= 2 X= 0 VALUE=  16
+ADDR=   65 CH=  0 Y= 2 X= 1 VALUE=  14
+ADDR=   66 CH=  0 Y= 2 X= 2 VALUE=   4
+ADDR=   67 CH=  0 Y= 2 X= 3 VALUE=   0
+ADDR=   68 CH=  0 Y= 2 X= 4 VALUE=   2
+ADDR=   69 CH=  0 Y= 2 X= 5 VALUE=  12
+ADDR=   70 CH=  0 Y= 2 X= 6 VALUE=   7
+ADDR=   71 CH=  0 Y= 2 X= 7 VALUE=   0
+ADDR=   72 CH=  0 Y= 2 X= 8 VALUE=   7
+ADDR=   73 CH=  0 Y= 2 X= 9 VALUE=   8
+ADDR=   74 CH=  0 Y= 2 X=10 VALUE=   5
+ADDR=   75 CH=  0 Y= 2 X=11 VALUE=   1
+ADDR=   76 CH=  0 Y= 2 X=12 VALUE=   7
+ADDR=   77 CH=  0 Y= 2 X=13 VALUE=  11
+ADDR=   78 CH=  0 Y= 2 X=14 VALUE=   6
+ADDR=   79 CH=  0 Y= 2 X=15 VALUE=   6
+ADDR=   80 CH=  0 Y= 2 X=16 VALUE=   4
+ADDR=   81 CH=  0 Y= 2 X=17 VALUE=   6
+ADDR=   82 CH=  0 Y= 2 X=18 VALUE=   8
+ADDR=   83 CH=  0 Y= 2 X=19 VALUE=  12
+ADDR=   84 CH=  0 Y= 2 X=20 VALUE=   5
+ADDR=   85 CH=  0 Y= 2 X=21 VALUE=   1
+ADDR=   86 CH=  0 Y= 2 X=22 VALUE=   6
+ADDR=   87 CH=  0 Y= 2 X=23 VALUE=   9
+ADDR=   88 CH=  0 Y= 2 X=24 VALUE=  10
+ADDR=   89 CH=  0 Y= 2 X=25 VALUE=   8
+ADDR=   90 CH=  0 Y= 2 X=26 VALUE=   5
+ADDR=   91 CH=  0 Y= 2 X=27 VALUE=  11
+ADDR=   92 CH=  0 Y= 2 X=28 VALUE=  12
+ADDR=   93 CH=  0 Y= 2 X=29 VALUE=   9
+ADDR=   94 CH=  0 Y= 2 X=30 VALUE=   8
+ADDR=   95 CH=  0 Y= 2 X=31 VALUE=   6
+ADDR=   96 CH=  0 Y= 3 X= 0 VALUE=   0
+ADDR=   97 CH=  0 Y= 3 X= 1 VALUE=   4
+ADDR=   98 CH=  0 Y= 3 X= 2 VALUE=   4
+ADDR=   99 CH=  0 Y= 3 X= 3 VALUE=   2
+ADDR=  100 CH=  0 Y= 3 X= 4 VALUE=   1
+ADDR=  101 CH=  0 Y= 3 X= 5 VALUE=   5
+ADDR=  102 CH=  0 Y= 3 X= 6 VALUE=  10
+ADDR=  103 CH=  0 Y= 3 X= 7 VALUE=  10
+ADDR=  104 CH=  0 Y= 3 X= 8 VALUE=   7
+ADDR=  105 CH=  0 Y= 3 X= 9 VALUE=   5
+ADDR=  106 CH=  0 Y= 3 X=10 VALUE=   5
+ADDR=  107 CH=  0 Y= 3 X=11 VALUE=   7
+ADDR=  108 CH=  0 Y= 3 X=12 VALUE=   3
+ADDR=  109 CH=  0 Y= 3 X=13 VALUE=  12
+ADDR=  110 CH=  0 Y= 3 X=14 VALUE=  14
+ADDR=  111 CH=  0 Y= 3 X=15 VALUE=   8
+ADDR=  112 CH=  0 Y= 3 X=16 VALUE=   5
+ADDR=  113 CH=  0 Y= 3 X=17 VALUE=   7
+ADDR=  114 CH=  0 Y= 3 X=18 VALUE=   8
+ADDR=  115 CH=  0 Y= 3 X=19 VALUE=   9
+ADDR=  116 CH=  0 Y= 3 X=20 VALUE=   7
+ADDR=  117 CH=  0 Y= 3 X=21 VALUE=   4
+ADDR=  118 CH=  0 Y= 3 X=22 VALUE=   2
+ADDR=  119 CH=  0 Y= 3 X=23 VALUE=   5
+ADDR=  120 CH=  0 Y= 3 X=24 VALUE=   9
+ADDR=  121 CH=  0 Y= 3 X=25 VALUE=   8
+ADDR=  122 CH=  0 Y= 3 X=26 VALUE=   6
+ADDR=  123 CH=  0 Y= 3 X=27 VALUE=   4
+ADDR=  124 CH=  0 Y= 3 X=28 VALUE=   7
+ADDR=  125 CH=  0 Y= 3 X=29 VALUE=   7
+ADDR=  126 CH=  0 Y= 3 X=30 VALUE=   8
+ADDR=  127 CH=  0 Y= 3 X=31 VALUE=   8
+
+SELECTED RTL DW1 ADDRESSES
+--------------------------
+ADDR=    0 CH=  0 Y= 0 X= 0 GOLDEN=   2
+ADDR=    1 CH=  0 Y= 0 X= 1 GOLDEN=   8
+ADDR=    2 CH=  0 Y= 0 X= 2 GOLDEN=  16
+ADDR=    3 CH=  0 Y= 0 X= 3 GOLDEN=  23
+ADDR=   32 CH=  0 Y= 1 X= 0 GOLDEN=   8
+ADDR=   33 CH=  0 Y= 1 X= 1 GOLDEN=   0
+ADDR=   34 CH=  0 Y= 1 X= 2 GOLDEN=   0
+ADDR=   35 CH=  0 Y= 1 X= 3 GOLDEN=   3
+ADDR=    4 CH=  0 Y= 0 X= 4 GOLDEN=  14
+ADDR=    5 CH=  0 Y= 0 X= 5 GOLDEN=   0
+ADDR=    6 CH=  0 Y= 0 X= 6 GOLDEN=   7
+ADDR=    7 CH=  0 Y= 0 X= 7 GOLDEN=  18
+ADDR=   36 CH=  0 Y= 1 X= 4 GOLDEN=  21
+ADDR=   37 CH=  0 Y= 1 X= 5 GOLDEN=  16
+ADDR=   38 CH=  0 Y= 1 X= 6 GOLDEN=   0
+ADDR=   39 CH=  0 Y= 1 X= 7 GOLDEN=   1
+ADDR=    8 CH=  0 Y= 0 X= 8 GOLDEN=  11
+ADDR=    9 CH=  0 Y= 0 X= 9 GOLDEN=   7
+ADDR=   10 CH=  0 Y= 0 X=10 GOLDEN=  13
+ADDR=   11 CH=  0 Y= 0 X=11 GOLDEN=  15
+ADDR=   40 CH=  0 Y= 1 X= 8 GOLDEN=   5
+ADDR=   41 CH=  0 Y= 1 X= 9 GOLDEN=   6
+ADDR=   42 CH=  0 Y= 1 X=10 GOLDEN=   7
+ADDR= 1024 CH=  1 Y= 0 X= 0 GOLDEN=   0
+ADDR= 1025 CH=  1 Y= 0 X= 1 GOLDEN=   0

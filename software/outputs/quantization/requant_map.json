@@ -1,0 +1,162 @@
+[
+  {
+    "layer": "stem.conv",
+    "weight_scale": 0.0022310103018452804,
+    "input_scale": 0.016744005398487482,
+    "output_scale": 0.015729953923563317,
+    "output_scale_source": "dw_sep_1.depthwise",
+    "m_float": 0.002374835216918186,
+    "m_fixed": 1305579468,
+    "shift": 39
+  },
+  {
+    "layer": "dw_sep_1.depthwise",
+    "weight_scale": 0.03804774171724094,
+    "input_scale": 0.015729953923563317,
+    "output_scale": 0.02866850500031719,
+    "output_scale_source": "dw_sep_1.pointwise",
+    "m_float": 0.020876192326778675,
+    "m_fixed": 1434601013,
+    "shift": 36
+  },
+  {
+    "layer": "dw_sep_1.pointwise",
+    "weight_scale": 0.006631371073835478,
+    "input_scale": 0.02866850500031719,
+    "output_scale": 0.026882027077862598,
+    "output_scale_source": "dw_sep_2.depthwise",
+    "m_float": 0.007072066932994364,
+    "m_fixed": 1943954956,
+    "shift": 38
+  },
+  {
+    "layer": "dw_sep_2.depthwise",
+    "weight_scale": 0.010116778020783672,
+    "input_scale": 0.026882027077862598,
+    "output_scale": 0.024664676095557024,
+    "output_scale_source": "dw_sep_2.pointwise",
+    "m_float": 0.01102627497080415,
+    "m_fixed": 1515439693,
+    "shift": 37
+  },
+  {
+    "layer": "dw_sep_2.pointwise",
+    "weight_scale": 0.005925267230807327,
+    "input_scale": 0.024664676095557024,
+    "output_scale": 0.016617557195227915,
+    "output_scale_source": "dw_sep_3.depthwise",
+    "m_float": 0.008794601716156538,
+    "m_fixed": 1208720856,
+    "shift": 37
+  },
+  {
+    "layer": "dw_sep_3.depthwise",
+    "weight_scale": 0.017119621667336292,
+    "input_scale": 0.016617557195227915,
+    "output_scale": 0.021105114869245396,
+    "output_scale_source": "dw_sep_3.pointwise",
+    "m_float": 0.013479495088282152,
+    "m_fixed": 1852607698,
+    "shift": 37
+  },
+  {
+    "layer": "dw_sep_3.pointwise",
+    "weight_scale": 0.0031498855962528017,
+    "input_scale": 0.021105114869245396,
+    "output_scale": 0.010006110499224325,
+    "output_scale_source": "dw_sep_4.depthwise",
+    "m_float": 0.006643810033783891,
+    "m_fixed": 1826236596,
+    "shift": 38
+  },
+  {
+    "layer": "dw_sep_4.depthwise",
+    "weight_scale": 0.008100454262861117,
+    "input_scale": 0.010006110499224325,
+    "output_scale": 0.016793900587427333,
+    "output_scale_source": "dw_sep_4.pointwise",
+    "m_float": 0.004826397537971717,
+    "m_fixed": 1326670053,
+    "shift": 38
+  },
+  {
+    "layer": "dw_sep_4.pointwise",
+    "weight_scale": 0.00317637164761701,
+    "input_scale": 0.016793900587427333,
+    "output_scale": 0.010098589686896857,
+    "output_scale_source": "dw_sep_5.depthwise",
+    "m_float": 0.005282289045570137,
+    "m_fixed": 1451984557,
+    "shift": 38
+  },
+  {
+    "layer": "dw_sep_5.depthwise",
+    "weight_scale": 0.013688192592831109,
+    "input_scale": 0.010098589686896857,
+    "output_scale": 0.01326402341286967,
+    "output_scale_source": "dw_sep_5.pointwise",
+    "m_float": 0.010421531706292113,
+    "m_fixed": 1432324411,
+    "shift": 37
+  },
+  {
+    "layer": "dw_sep_5.pointwise",
+    "weight_scale": 0.0027396364474859764,
+    "input_scale": 0.01326402341286967,
+    "output_scale": 0.007963215272257648,
+    "output_scale_source": "dw_sep_6.depthwise",
+    "m_float": 0.004563307751933063,
+    "m_fixed": 1254352484,
+    "shift": 38
+  },
+  {
+    "layer": "dw_sep_6.depthwise",
+    "weight_scale": 0.0174853238533801,
+    "input_scale": 0.007963215272257648,
+    "output_scale": 0.014701182448019193,
+    "output_scale_source": "dw_sep_6.pointwise",
+    "m_float": 0.009471306028745205,
+    "m_fixed": 1301726389,
+    "shift": 37
+  },
+  {
+    "layer": "dw_sep_6.pointwise",
+    "weight_scale": 0.002671578503030492,
+    "input_scale": 0.014701182448019193,
+    "output_scale": 0.01099152264632578,
+    "output_scale_source": "dw_sep_7.depthwise",
+    "m_float": 0.003573241329797572,
+    "m_fixed": 1964410195,
+    "shift": 39
+  },
+  {
+    "layer": "dw_sep_7.depthwise",
+    "weight_scale": 0.020877477690929503,
+    "input_scale": 0.01099152264632578,
+    "output_scale": 0.02091353521572323,
+    "output_scale_source": "dw_sep_7.pointwise",
+    "m_float": 0.010972571900014712,
+    "m_fixed": 1508058799,
+    "shift": 37
+  },
+  {
+    "layer": "dw_sep_7.pointwise",
+    "weight_scale": 0.01324975396704486,
+    "input_scale": 0.02091353521572323,
+    "output_scale": 0.05874943920946497,
+    "output_scale_source": "fc",
+    "m_float": 0.004716627084753833,
+    "m_fixed": 1296496581,
+    "shift": 38
+  },
+  {
+    "layer": "fc",
+    "weight_scale": 0.004926448731910525,
+    "input_scale": 0.05874943920946497,
+    "output_scale": null,
+    "m_float": null,
+    "m_fixed": null,
+    "shift": null,
+    "note": "final FC layer: argmax raw INT32 accumulators; no requantization"
+  }
+]

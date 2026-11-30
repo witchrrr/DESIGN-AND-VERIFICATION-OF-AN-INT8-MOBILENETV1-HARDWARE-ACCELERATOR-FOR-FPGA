@@ -1,0 +1,52 @@
+{
+  "model": {
+    "architecture": "MobileNetV1CIFAR10",
+    "width_mult": 2.0,
+    "num_classes": 10
+  },
+  "calibration": {
+    "samples": 512
+  },
+  "accuracy": {
+    "fp32": 0.9112,
+    "int8_simulated": 0.9086,
+    "accuracy_change": 0.0026000000000000467
+  },
+  "weight_scales": {
+    "stem.conv": 0.0022310103018452804,
+    "dw_sep_1.depthwise": 0.03804774171724094,
+    "dw_sep_1.pointwise": 0.006631371073835478,
+    "dw_sep_2.depthwise": 0.010116778020783672,
+    "dw_sep_2.pointwise": 0.005925267230807327,
+    "dw_sep_3.depthwise": 0.017119621667336292,
+    "dw_sep_3.pointwise": 0.0031498855962528017,
+    "dw_sep_4.depthwise": 0.008100454262861117,
+    "dw_sep_4.pointwise": 0.00317637164761701,
+    "dw_sep_5.depthwise": 0.013688192592831109,
+    "dw_sep_5.pointwise": 0.0027396364474859764,
+    "dw_sep_6.depthwise": 0.0174853238533801,
+    "dw_sep_6.pointwise": 0.002671578503030492,
+    "dw_sep_7.depthwise": 0.020877477690929503,
+    "dw_sep_7.pointwise": 0.01324975396704486,
+    "fc": 0.004926448731910525
+  },
+  "activation_scales": {
+    "stem.conv": 0.016744005398487482,
+    "dw_sep_1.depthwise": 0.015729953923563317,
+    "dw_sep_1.pointwise": 0.02866850500031719,
+    "dw_sep_2.depthwise": 0.026882027077862598,
+    "dw_sep_2.pointwise": 0.024664676095557024,
+    "dw_sep_3.depthwise": 0.016617557195227915,
+    "dw_sep_3.pointwise": 0.021105114869245396,
+    "dw_sep_4.depthwise": 0.010006110499224325,
+    "dw_sep_4.pointwise": 0.016793900587427333,
+    "dw_sep_5.depthwise": 0.010098589686896857,
+    "dw_sep_5.pointwise": 0.01326402341286967,
+    "dw_sep_6.depthwise": 0.007963215272257648,
+    "dw_sep_6.pointwise": 0.014701182448019193,
+    "dw_sep_7.depthwise": 0.01099152264632578,
+    "dw_sep_7.pointwise": 0.02091353521572323,
+    "avgpool": 0.05874943920946497,
+    "fc": 0.05874943920946497
+  }
+}
